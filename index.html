@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexBank | Your Digital Wallet</title>
+    <meta name="description" content="Manage your finances with NexBank - The most premium digital wallet experience.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <span>NexBank</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-wallet"></i> My Wallet</a></li>
+                    <li><a href="#"><i class="fas fa-exchange-alt"></i> Transactions</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <img src="https://ui-avatars.com/api/?name=Alex+Morgan&background=7000FF&color=fff" alt="User Profile">
+                    <div class="user-info">
+                        <p class="user-name">Alex Morgan</p>
+                        <p class="user-status">Premium Member</p>
+                    </div>
+                </div>
+                <button class="logout-btn"><i class="fas fa-sign-out-alt"></i></button>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard">
+            <header class="dashboard-header">
+                <div class="greeting">
+                    <h1>Welcome back, Alex!</h1>
+                    <p>Track and manage your finances seamlessly.</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search transactions...">
+                    </div>
+                    <button class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge"></span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Balance & Card Section -->
+                <section class="overview-section">
+                    <div class="balance-card glass">
+                        <p class="label">Total Balance</p>
+                        <h2 id="total-balance">$12,450.00</h2>
+                        <div class="balance-stats">
+                            <span class="trend up"><i class="fas fa-arrow-up"></i> +2.5%</span>
+                            <span class="period">vs last month</span>
+                        </div>
+                    </div>
+
+                    <div class="virtual-card-container">
+                        <div class="virtual-card glass">
+                            <div class="card-top">
+                                <span class="card-type">Platinum</span>
+                                <i class="fab fa-cc-visa"></i>
+                            </div>
+                            <div class="card-number">
+                                <span>4582</span>
+                                <span>****</span>
+                                <span>****</span>
+                                <span>9012</span>
+                            </div>
+                            <div class="card-bottom">
+                                <div class="card-holder">
+                                    <p>Card Holder</p>
+                                    <span>ALEX MORGAN</span>
+                                </div>
+                                <div class="card-expiry">
+                                    <p>Expires</p>
+                                    <span>12/28</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Transactions Section -->
+                <section class="transactions-section glass">
+                    <div class="section-header">
+                        <h3>Recent Transactions</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="transaction-list" id="transaction-list">
+                        <!-- Transactions will be injected here -->
+                    </div>
+                </section>
+
+                <!-- Quick Transfer & Analytics -->
+                <section class="quick-transfer-section glass">
+                    <h3>Quick Transfer</h3>
+                    <div class="contacts">
+                        <div class="contact">
+                            <img src="https://ui-avatars.com/api/?name=Sarah+J&background=00F2FF&color=fff" alt="Sarah">
+                            <span>Sarah</span>
+                        </div>
+                        <div class="contact">
+                            <img src="https://ui-avatars.com/api/?name=John+D&background=7000FF&color=fff" alt="John">
+                            <span>John</span>
+                        </div>
+                        <div class="contact">
+                            <img src="https://ui-avatars.com/api/?name=Mike+L&background=FF0055&color=fff" alt="Mike">
+                            <span>Mike</span>
+                        </div>
+                        <div class="contact-add">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <form id="transfer-form" class="transfer-form">
+                        <div class="input-group">
+                            <label>Amount</label>
+                            <div class="amount-input">
+                                <span>$</span>
+                                <input type="number" id="transfer-amount" placeholder="0.00" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="send-btn">Send Money <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
